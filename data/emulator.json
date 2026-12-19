@@ -1,11 +1,11 @@
 {
   "gatewayUrl": "https://vexa-ai-agent.replyraven001.workers.dev",
   "status": "online",
-  "lastHeartbeat": "2026-12-19T09:46:11.712877+00:00",
+  "lastHeartbeat": "2026-12-19T16:14:23.443923+00:00",
   "deviceModel": "Pixel 7",
   "androidVersion": "14",
   "resolution": "1080x2400",
   "loggedInAccount": "preserved-session",
-  "activeRunId": "50472212177",
-  "updatedAt": "2026-12-19T09:46:11.712877+00:00"
+  "activeRunId": "50509414313",
+  "updatedAt": "2026-12-19T16:14:23.443923+00:00"
 }
